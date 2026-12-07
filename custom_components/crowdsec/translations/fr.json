@@ -1,0 +1,58 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Configuration de CrowdSec LAPI",
+        "description": "Saisissez les informations de connexion de votre API locale (LAPI) CrowdSec.",
+        "data": {
+          "host": "Hôte",
+          "port": "Port",
+          "api_key": "Clé d'API",
+          "scheme": "Protocole (http ou https)",
+          "scan_interval": "Intervalle de scan (secondes)",
+          "geo_provider": "Géolocalisation des IP bannies"
+        },
+        "data_description": {
+          "geo_provider": "Désactivée par défaut : aucune IP bannie ne quitte Home Assistant. Le fournisseur local lit crowdsec/GeoLite2-City.mmdb (et, s'il est présent, GeoLite2-ASN.mmdb) dans le dossier de configuration, hors ligne ; un fournisseur distant envoie les IP bannies à ce service tiers."
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Impossible de se connecter à la LAPI CrowdSec. Vérifiez l'hôte, le port et la clé d'API.",
+      "unknown": "Une erreur inconnue s'est produite."
+    },
+    "abort": {
+      "already_configured": "Cette instance CrowdSec est déjà configurée."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Options de CrowdSec LAPI",
+        "data": {
+          "scan_interval": "Fréquence de mise à jour (secondes)",
+          "geo_provider": "Géolocalisation des IP bannies"
+        },
+        "data_description": {
+          "geo_provider": "Désactivée par défaut : aucune IP bannie ne quitte Home Assistant. Le fournisseur local lit crowdsec/GeoLite2-City.mmdb (et, s'il est présent, GeoLite2-ASN.mmdb) dans le dossier de configuration, hors ligne ; un fournisseur distant envoie les IP bannies à ce service tiers."
+        }
+      }
+    }
+  },
+  "selector": {
+    "geo_provider": {
+      "options": {
+        "none": "Désactivée",
+        "geolite2_file": "Fichier GeoLite2 (local, hors ligne, gratuit)",
+        "ipquery": "ipquery.io (distant, HTTPS, gratuit)",
+        "ip_api": "ip-api.com (distant, HTTP, gratuit)"
+      }
+    }
+  },
+  "device_automation": {
+    "trigger_type": {
+      "new_decision": "Une nouvelle décision est détectée",
+      "decision_removed": "Une décision a expiré"
+    }
+  }
+}

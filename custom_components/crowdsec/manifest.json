@@ -1,0 +1,21 @@
+{
+    "domain":  "crowdsec",
+    "name":  "CrowdSec LAPI",
+    "config_flow":  true,
+    "dependencies":  [
+                         "http",
+                         "frontend",
+                         "lovelace"
+                     ],
+    "integration_type":  "service",
+    "iot_class":  "local_polling",
+    "requirements":  [
+                         "maxminddb\u003e=2.6.0"
+                     ],
+    "version":  "0.2.3",
+    "documentation":  "https://github.com/cob94440/ha-crowdsec",
+    "issue_tracker":  "https://github.com/cob94440/ha-crowdsec/issues",
+    "codeowners":  [
+                       "@cob94440"
+                   ]
+}
