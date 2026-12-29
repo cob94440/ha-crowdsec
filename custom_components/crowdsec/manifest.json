@@ -17,5 +17,5 @@
     "requirements":  [
                          "maxminddb\u003e=2.6.0"
                      ],
-    "version":  "0.2.3"
+    "version": "0.2.4"
 }
